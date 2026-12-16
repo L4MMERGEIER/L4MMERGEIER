@@ -17,7 +17,7 @@
 <img width="80" alt="image" src="https://64.media.tumblr.com/c124564932b19c4a1330fef329f8e52f/4432bab6f65440df-5c/s250x400/0bb9433d270d80c55386b8cc7a3d61b07789df3d.gifv" />
 <img width="80" alt="image" src="https://64.media.tumblr.com/fa12c80c2093513f07d2030428c3dd95/d271ef1b6979b284-a4/s100x200/2d4b615332f1bfb8ac8da7d797f35598debfe868.pnj" />
    <p align="center">
-  ${\textsf{\color{#c87e5c} ᴋᴇɴᴏᴘsɪᴀ/ʟᴀᴍ
+  ${\textsf{\color{#c87e5c} ᴠᴇʟᴠᴇᴛ/ʟᴀᴍ
   }}$<p align="center">
   ${\textsf{\color{#cc9a72} sʜᴇ/ʜᴇʀ + ʜᴇ/ʜɪᴍ
   }}$
